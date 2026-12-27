@@ -1,7 +1,7 @@
 github.com/nayefradwi/nayef_go_common/errors v1.0.10 h1:LX7mN9UohNXG8XrWFr5kSiipTMJwotF9UszR2sxiPdg=
 github.com/nayefradwi/nayef_go_common/errors v1.0.10/go.mod h1:yQyU54cdlNeA60y98BDv2jcq7DZC6YUxQw7GfyCS3BI=
-github.com/nayefradwi/nayef_go_common/httputil v1.0.6 h1:XaoKFtTKIcstq5c0FJVme7yco8Vq5BUvN1l4MqB5CVs=
-github.com/nayefradwi/nayef_go_common/httputil v1.0.6/go.mod h1:A1kVehpI6qVfckAEHPXFAcLrzH8h0iKdQA7JaVZKvfY=
+github.com/nayefradwi/nayef_go_common/httputil v1.1.2 h1:sXqSnxBckNe6d2OEfK2lxqrZ2qXbhzyoU8qm6NhEyeM=
+github.com/nayefradwi/nayef_go_common/httputil v1.1.2/go.mod h1:dbOwkbUt4kVyFE2idABOeyIP3N24zYVDJ+/24wk5JrE=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=

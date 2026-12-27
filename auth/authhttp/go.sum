@@ -2,12 +2,12 @@ github.com/golang-jwt/jwt/v5 v5.4.0 h1:jJN4zDEjOuLrf58D7fEGYMrWDiGczMt+IavHmCc8l
 github.com/golang-jwt/jwt/v5 v5.4.0/go.mod h1:fxCRLWMO43lRc8nhHWY6LGqRcf+1gQWArsqaEUEa5bE=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
-github.com/nayefradwi/nayef_go_common/auth v1.0.0 h1:Ab+RiBTneFAQ6bUqDdJEgh5y9GjMSBffJSwlfuh9ZFk=
-github.com/nayefradwi/nayef_go_common/auth v1.0.0/go.mod h1:doCfMnJ3VxQWgcvJS5KXLtFxZRGLVTSdX9APuzjAYOs=
+github.com/nayefradwi/nayef_go_common/auth v1.0.3 h1:M1qh78bNsgybSBofM2RDjeG+CxDnDSKfzP9ux0CBF14=
+github.com/nayefradwi/nayef_go_common/auth v1.0.3/go.mod h1:eXhio4sswIQ2P4Apbn3kvkEcTes5POz7sQDHY8KN+2w=
 github.com/nayefradwi/nayef_go_common/errors v1.0.10 h1:LX7mN9UohNXG8XrWFr5kSiipTMJwotF9UszR2sxiPdg=
 github.com/nayefradwi/nayef_go_common/errors v1.0.10/go.mod h1:yQyU54cdlNeA60y98BDv2jcq7DZC6YUxQw7GfyCS3BI=
-github.com/nayefradwi/nayef_go_common/httputil v1.0.7 h1:xRhyVISwU35iBFoeReZ+6MBFfMtFiRnGxkZaTxnSjsc=
-github.com/nayefradwi/nayef_go_common/httputil v1.0.7/go.mod h1:A1kVehpI6qVfckAEHPXFAcLrzH8h0iKdQA7JaVZKvfY=
+github.com/nayefradwi/nayef_go_common/httputil v1.1.2 h1:sXqSnxBckNe6d2OEfK2lxqrZ2qXbhzyoU8qm6NhEyeM=
+github.com/nayefradwi/nayef_go_common/httputil v1.1.2/go.mod h1:dbOwkbUt4kVyFE2idABOeyIP3N24zYVDJ+/24wk5JrE=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
