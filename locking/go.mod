@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/go-redsync/redsync/v4 v4.18.2
-	github.com/nayefradwi/nayef_go_common/errors v1.0.7
+	github.com/nayefradwi/nayef_go_common/errors v1.0.10
 	github.com/nayefradwi/nayef_go_common/redisutil v0.1.3
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/stretchr/testify v1.12.1

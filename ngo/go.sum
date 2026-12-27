@@ -142,8 +142,8 @@ github.com/nayefradwi/nayef_go_common/auth v1.0.0 h1:Ab+RiBTneFAQ6bUqDdJEgh5y9Gj
 github.com/nayefradwi/nayef_go_common/auth v1.0.0/go.mod h1:doCfMnJ3VxQWgcvJS5KXLtFxZRGLVTSdX9APuzjAYOs=
 github.com/nayefradwi/nayef_go_common/auth/authpg v1.0.0 h1:na1oQYVCeJAu70Qbdg12Sr0CSxSw3h+F7SEjMICjF3k=
 github.com/nayefradwi/nayef_go_common/auth/authpg v1.0.0/go.mod h1:NZ/mo/kRPf0n24dgDcZj4ssXw2VQRUqA1rX4CipiJyc=
-github.com/nayefradwi/nayef_go_common/errors v1.0.8 h1:Z4h/xeM2HmfFkw7hk8nixNYKSj1u+XAhrdw8LYGjLMY=
-github.com/nayefradwi/nayef_go_common/errors v1.0.8/go.mod h1:Q08yPrQ4V+EI5r70zGzOVgnLUzGJKWf8Wla2Xlg44+s=
+github.com/nayefradwi/nayef_go_common/errors v1.0.10 h1:LX7mN9UohNXG8XrWFr5kSiipTMJwotF9UszR2sxiPdg=
+github.com/nayefradwi/nayef_go_common/errors v1.0.10/go.mod h1:yQyU54cdlNeA60y98BDv2jcq7DZC6YUxQw7GfyCS3BI=
 github.com/opencontainers/go-digest v1.0.0 h1:apOUWs51W5PlhuyGyz9FCeeBIOUDA/6nW8Oi/yOhh5U=
 github.com/opencontainers/go-digest v1.0.0/go.mod h1:0JzlMkj0TRzQZfJkVvzbP0HBR3IKzErnv2BNG4W4MAM=
 github.com/opencontainers/image-spec v1.1.1 h1:y0fUlFfIZhPF1W537XOLg0/fcx6zcHCJwooC2xJA040=
