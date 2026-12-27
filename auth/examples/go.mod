@@ -14,14 +14,14 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.14.1
-	github.com/nayefradwi/nayef_go_common/auth v1.0.0
+	github.com/nayefradwi/nayef_go_common/auth v1.0.3
 	github.com/nayefradwi/nayef_go_common/auth/authhttp v0.0.0-00010101000000-000000000000
 	github.com/nayefradwi/nayef_go_common/auth/authpg v0.0.0-00010101000000-000000000000
 	github.com/nayefradwi/nayef_go_common/auth/authredis v0.0.0-00010101000000-000000000000
 	github.com/nayefradwi/nayef_go_common/errors v1.0.10
-	github.com/nayefradwi/nayef_go_common/httputil v1.0.7
-	github.com/nayefradwi/nayef_go_common/pgutil v0.1.9
-	github.com/nayefradwi/nayef_go_common/redisutil v0.1.4
+	github.com/nayefradwi/nayef_go_common/httputil v1.1.2
+	github.com/nayefradwi/nayef_go_common/pgutil v0.1.11
+	github.com/nayefradwi/nayef_go_common/redisutil v0.1.5
 	github.com/redis/go-redis/v9 v9.24.1
 )
 
