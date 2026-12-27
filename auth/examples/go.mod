@@ -18,7 +18,7 @@ require (
 	github.com/nayefradwi/nayef_go_common/auth/authhttp v0.0.0-00010101000000-000000000000
 	github.com/nayefradwi/nayef_go_common/auth/authpg v0.0.0-00010101000000-000000000000
 	github.com/nayefradwi/nayef_go_common/auth/authredis v0.0.0-00010101000000-000000000000
-	github.com/nayefradwi/nayef_go_common/errors v1.0.8
+	github.com/nayefradwi/nayef_go_common/errors v1.0.10
 	github.com/nayefradwi/nayef_go_common/httputil v1.0.7
 	github.com/nayefradwi/nayef_go_common/pgutil v0.1.9
 	github.com/nayefradwi/nayef_go_common/redisutil v0.1.4
