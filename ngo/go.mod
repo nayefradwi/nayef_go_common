@@ -6,7 +6,7 @@ require (
 	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/mattn/go-isatty v0.0.24
-	github.com/nayefradwi/nayef_go_common/auth/authpg v1.0.0
+	github.com/nayefradwi/nayef_go_common/auth/authpg v1.0.4
 	github.com/nayefradwi/nayef_go_common/errors v1.0.10
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
@@ -42,7 +42,7 @@ require (
 	github.com/muesli/ansi v0.0.0-20230316100256-276c6243b2f6 // indirect
 	github.com/muesli/cancelreader v0.2.2 // indirect
 	github.com/muesli/termenv v0.16.0 // indirect
-	github.com/nayefradwi/nayef_go_common/auth v1.0.0 // indirect
+	github.com/nayefradwi/nayef_go_common/auth v1.0.3 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v1.3.2 // indirect
 	golang.org/x/crypto v0.62.0 // indirect

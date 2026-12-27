@@ -43,16 +43,22 @@ const (
 	TMPL_TODO         = "TODO.md.tmpl"
 )
 
-// Pinned so the copied authpg schema matches the store code the project runs;
-// bump together with the authpg require in ngo's go.mod.
-const AUTH_VERSION = "v1.0.1"
+// The authpg pin must match the schema copied into generated migrations; bump
+// each version together with that module's release.
+const (
+	AUTH_VERSION        = "v1.0.3"
+	AUTHPG_VERSION      = "v1.0.4"
+	AUTHREDIS_VERSION   = "v1.1.3"
+	AUTHHTTP_VERSION    = "v1.0.4"
+	AUTHCONNECT_VERSION = "v1.0.4"
+)
 
 const (
 	AUTH_PKG        = "github.com/nayefradwi/nayef_go_common/auth@" + AUTH_VERSION
-	AUTHPG_PKG      = "github.com/nayefradwi/nayef_go_common/auth/authpg@" + AUTH_VERSION
-	AUTHREDIS_PKG   = "github.com/nayefradwi/nayef_go_common/auth/authredis@" + AUTH_VERSION
-	AUTHHTTP_PKG    = "github.com/nayefradwi/nayef_go_common/auth/authhttp@" + AUTH_VERSION
-	AUTHCONNECT_PKG = "github.com/nayefradwi/nayef_go_common/auth/authconnect@" + AUTH_VERSION
+	AUTHPG_PKG      = "github.com/nayefradwi/nayef_go_common/auth/authpg@" + AUTHPG_VERSION
+	AUTHREDIS_PKG   = "github.com/nayefradwi/nayef_go_common/auth/authredis@" + AUTHREDIS_VERSION
+	AUTHHTTP_PKG    = "github.com/nayefradwi/nayef_go_common/auth/authhttp@" + AUTHHTTP_VERSION
+	AUTHCONNECT_PKG = "github.com/nayefradwi/nayef_go_common/auth/authconnect@" + AUTHCONNECT_VERSION
 )
 
 const (
